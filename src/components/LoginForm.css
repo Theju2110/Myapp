@@ -1,0 +1,54 @@
+.form-box {
+  width: 380px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-text {
+  text-align: center;
+  color: #444;
+}
+
+.brand-title {
+  text-align: center;
+  font-size: 28px;
+  color: #5a33ff;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.forgot-link {
+  color: #5a33ff;
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 18px;
+  background: #5a33ff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 15px;
+}

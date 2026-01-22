@@ -1,0 +1,63 @@
+.home-container {
+  text-align: center;
+  padding-top: 40px;
+  background: #f5f6ff;
+  height: 100vh;
+}
+
+.welcome-text {
+  font-size: 24px;
+  color: #333;
+  font-weight: 500;
+}
+
+.dashboard-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #5b4dff;
+  margin-bottom: 40px;
+}
+
+.profile-card {
+  width: 380px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.username {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.email {
+  font-size: 15px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.logout-btn {
+  width: 50%;
+  padding: 12px;
+  background: #6b5bff;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #5748ff;
+}
